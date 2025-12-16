@@ -49,4 +49,7 @@ public class Selector {
 
     public static final String Congratulations = "//*[@id=\"content\"]/div/p";
 
+    public static final String tableTbody = "//*[@id=\"table1\"]/tbody";
+
+
 }

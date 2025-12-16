@@ -18,9 +18,4 @@ Feature: The Internet
   Scenario: Sortable Data Tables - Example 1 displays the expected 4 results
     Given the user is on the data table page
     When the user verifies the data in the table
-      | Last Name | First Name | Email             | Due   | Web Site             | Action          |
-      | Smith     | John       | jsmith@gmail.com | $50.00 | http://www.jsmith.com| edit delete     |
-      | Bach      | Frank      | fbach@yahoo.com  | $51.00 | http://www.frank.com| edit delete     |
-      | Doe       | Jason      | jdoe@hotmail.com | $100.00| http://www.jdoe.com | edit delete     |
-      | Conway    | Tim        | tconway@earthlink.net | $50.00 | http://www.timconway.com | edit delete |
     Then the table data should match the expected data

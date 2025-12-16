@@ -26,7 +26,6 @@ public class BasicAuth extends Context {
     @When("valid credentials are supplied")
     public void valid_credentials_are_supplied() {
 
-//        manager.getDriver().get("https://admin:admin@the-internet.herokuapp.com/basic_auth");
         manager.getDriver().get("https://admin:admin@the-internet.herokuapp.com/basic_auth");
     }
 
@@ -35,7 +34,6 @@ public class BasicAuth extends Context {
         // Write code here that turns the phrase above into concrete actions
         helper.getText(Selector.Congratulations,"Congratulations! You must have the proper credentials.");
         System.out.println("Expected Output is visible");
-        manager.getDriver().quit();
     }
 
 }
